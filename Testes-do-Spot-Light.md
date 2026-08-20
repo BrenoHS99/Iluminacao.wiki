@@ -21,11 +21,13 @@ Essa luz tem o objetivo de simular a iluminação de um poste de luz, foi utiliz
 <img width="500" height="400" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/Holofote.jpg"/>
 
 ### Atributos da luz
-- Intensidade: 1000
-- Range: 200
-- Cor: Roxa
+- Intensidade: 50000
+- Inner Spot: 15
+- Outer Spot: 90
+- Range: 900
+- Cor: Branca
 - Shadow Type: Hard Shadows
-- Shadow Strength: 0.5
+- Shadow Strength: 1
 
 ### Descrição
-Além de abaixar a intensidade e alterar a cor da luz para roxa, foi alterado também a força que a sombra se comporta nos objetos, com isso, é possível perceber que a luz apenas é enfraquecida invés de ser completamente barrada pelos objetos, como se a sombra fosse um pouco ignorada, é possível fazer a comparação entre o chão atrás do objeto e o chão que está completamente iluminado.
+Essa luz foi feita com o objetivo de simular um grande holofote de grande potência que ilumina uma rua inteira. Foi aplicada uma intensidade consideravelmente alta, pois, valores menores acabaram não atingindo o resultado esperado, com uma luz bem fraca. Além disso, o alcance alto também faz diferença em relação a atingir o resultado desejado, pois era preciso de um alcance alto da luz para se iluminar uma rua inteira.
