@@ -1,29 +1,27 @@
 # Testes do Directional Light
 
-## Luz Alaranjada
+## Pôr do Sol
 
-<img width="600" height="350" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/PointLaranja.jpg"/>
+<img width="600" height="350" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/PorDoSol.jpg"/>
 
 ### Atributos da luz
-- Intensidade: 10000
-- Range: 200
+- Intensidade: 30
 - Cor: Laranja
+- Shadow Type: Soft Shadows
+- Shadow Strength: 1
+
+### Descrição
+Essa luz simula um pôr do sol através da cor alaranjada e da direção da luz estar apontando bastante para a horizontal, o tipo de sombra foi alterado para Soft Shadows pois passava uma impressão mais natural com as sombras mais suaves. A luz com uma intensidade forte aparenta fazer os objetos brilharem bastante, porém este valor não faz os objetos brilharem demais, mas mantém o seu brilho equilibrado.
+
+## Luz azul vindo de baixo
+
+<img width="600" height="350" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/LuzAzulDeBaixo.jpg"/>
+
+### Atributos da luz
+- Intensidade: 80
+- Cor: Azul
 - Shadow Type: Hard Shadows
 - Shadow Strength: 1
 
 ### Descrição
-Essa luz passa uma impressão de algo como a luz de um fogo por estar bem concentrado em uma parte específica. Além disso, o Shadow Type aparenta mudar como a sombra se comporta de acordo com os objetos que essa luz se encontra, o Hard Shadows por exemplo faz com que ela tenha uma sombra bem reta, diferente do Soft Shadows que faz uma sombra mais suave.
-
-## Luz Roxa mais Fraca
-
-<img width="600" height="350" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/PointRoxo.jpg"/>
-
-### Atributos da luz
-- Intensidade: 1000
-- Range: 200
-- Cor: Roxa
-- Shadow Type: Hard Shadows
-- Shadow Strength: 0.5
-
-### Descrição
-Além de abaixar a intensidade e alterar a cor da luz para roxa, foi alterado também a força que a sombra se comporta nos objetos, com isso, é possível perceber que a luz apenas é enfraquecida invés de ser completamente barrada pelos objetos, como se a sombra fosse um pouco ignorada, é possível fazer a comparação entre o chão atrás do objeto e o chão que está completamente iluminado.
+Essa luz não possui o objetivo de simular nenhum objeto do mundo real, porém, esse uso da luz possui um efeito interessante além de iluminar os objetos. A cor azul foi escolhida para diferenciar das demais e essa intensidade foi escolhida por ser a decisão ideal para não brilhar tanto os objetos. Como é possível observar na imagem, além dos objetos estarem sendo iluminados pela luz azul, a skybox no fundo também sofre alterações, pois a Directional Light é como o Sol da cena, que apontando para cima, escurece a skybox completamente.
