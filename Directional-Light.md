@@ -11,7 +11,7 @@
 - Shadow Strength: 1
 
 ### Descrição
-Essa luz simula um pôr do sol através da cor alaranjada e da direção da luz estar apontando bastante para a horizontal, o tipo de sombra foi alterado para Soft Shadows pois passava uma impressão mais natural com as sombras mais suaves. A luz com uma intensidade forte aparenta fazer os objetos brilharem bastante, porém este valor não faz os objetos brilharem demais, mas mantém o seu brilho equilibrado.
+Essa luz simula um pôr do sol através da cor alaranjada, além da direção da luz estar apontando bastante para a horizontal, assim como o sol. O tipo de sombra foi alterado para Soft Shadows pois passava uma impressão mais natural com as sombras mais suaves. A luz com uma intensidade forte aparenta fazer os objetos brilharem bastante, porém este valor não faz os objetos brilharem demais, mas mantém o seu brilho equilibrado.
 
 ## Luz azul vindo de baixo
 
@@ -24,4 +24,4 @@ Essa luz simula um pôr do sol através da cor alaranjada e da direção da luz 
 - Shadow Strength: 1
 
 ### Descrição
-Essa luz não possui o objetivo de simular nenhum objeto do mundo real, porém, esse uso da luz possui um efeito interessante além de iluminar os objetos. A cor azul foi escolhida para diferenciar das demais e essa intensidade foi escolhida por ser a decisão ideal para não brilhar tanto os objetos. Como é possível observar na imagem, além dos objetos estarem sendo iluminados pela luz azul, a skybox no fundo também sofre alterações, pois a Directional Light é como o Sol da cena, que apontando para cima, escurece o céu completamente, como se o Sol estivesse embaixo da Terra.
+Essa luz não possui o objetivo de simular nenhum objeto do mundo real, porém, esse uso da luz possui um efeito interessante além de iluminar os objetos. A cor azul foi escolhida apenas para diferenciá-la das demais, já essa intensidade foi escolhida por ser a decisão ideal para não brilhar tanto os objetos. Como é possível observar na imagem, além dos objetos estarem sendo iluminados pela luz azul, a skybox no fundo também sofre alterações, pois a Directional Light é como o sol da cena, que apontando para cima, escurece o céu completamente, como se o sol estivesse embaixo da Terra.
