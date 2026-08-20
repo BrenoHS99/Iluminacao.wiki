@@ -4,7 +4,7 @@
 
 <img width="600" height="350" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/PointLaranja.jpg"/>
 
-### Atributos notáveis
+### Atributos da luz
 - Intensidade: 10000
 - Range: 200
 - Cor: Laranja
@@ -18,7 +18,7 @@ Essa luz passa uma impressão de algo como a luz de um fogo por estar bem concen
 
 <img width="600" height="350" alt="image" src="https://github.com/BrenoHS99/Iluminacao/blob/main/Imagens/PointRoxo.jpg"/>
 
-### Atributos notáveis
+### Atributos da luz
 - Intensidade: 1000
 - Range: 200
 - Cor: Roxa
