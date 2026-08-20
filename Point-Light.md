@@ -26,4 +26,4 @@ Essa luz passa uma impressão de algo como a luz de um fogo por estar bem concen
 - Shadow Strength: 0.5
 
 ### Descrição
-Além de abaixar a intensidade e alterar a cor da luz para roxa, foi alterado também a força que a sombra se comporta nos objetos, com isso, é possível perceber que a luz apenas é enfraquecida invés de ser completamente barrada por objetos, como se a sombra fosse um pouco ignorada, é possível fazer a comparação entre atrás do objeto e a direção direta para luz.
+Além de abaixar a intensidade e alterar a cor da luz para roxa, foi alterado também a força que a sombra se comporta nos objetos, com isso, é possível perceber que a luz apenas é enfraquecida invés de ser completamente barrada pelos objetos, como se a sombra fosse um pouco ignorada, é possível fazer a comparação entre o chão atrás do objeto e o chão que está completamente iluminado.
